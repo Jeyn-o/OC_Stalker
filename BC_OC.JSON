@@ -182964,9 +182964,9 @@
   },
   "2509506": {
     "name": "Break the Bank",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1795971253,
-    "executed_at": null,
+    "executed_at": 1795971310,
     "slots": {
       "undefined": {
         "user_id": 2419133,
@@ -183986,15 +183986,15 @@
   "2540336": {
     "name": "Clinical Precision",
     "status": "Recruiting",
-    "ready_at": 1796054590,
+    "ready_at": 1796140990,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 2583853,
-        "user_name": "frkn",
-        "checkpoint_pass_rate": 71,
-        "position": "Imitator",
-        "item_available": true
+        "user_id": 2675301,
+        "user_name": "ExiledAstronaut",
+        "checkpoint_pass_rate": 75,
+        "position": "Cleaner",
+        "item_available": false
       }
     },
     "action_log": [
@@ -184007,6 +184007,26 @@
         "checkpoint_pass_rate": 71,
         "position": "Imitator",
         "item_available": true
+      },
+      {
+        "timestamp": 1795971663,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 2583853,
+        "user_name": "frkn",
+        "checkpoint_pass_rate": 71,
+        "position": "Imitator",
+        "item_available": true
+      },
+      {
+        "timestamp": 1795971663,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2675301,
+        "user_name": "ExiledAstronaut",
+        "checkpoint_pass_rate": 75,
+        "position": "Cleaner",
+        "item_available": false
       }
     ]
   },
