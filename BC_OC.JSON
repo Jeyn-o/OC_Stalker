@@ -182577,9 +182577,9 @@
   },
   "2504577": {
     "name": "Break the Bank",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1795911646,
-    "executed_at": null,
+    "executed_at": 1795911668,
     "slots": {
       "undefined": {
         "user_id": 2408196,
@@ -183320,8 +183320,8 @@
   },
   "2519068": {
     "name": "Break the Bank",
-    "status": "Recruiting",
-    "ready_at": 1796147692,
+    "status": "Planning",
+    "ready_at": 1796234092,
     "executed_at": null,
     "slots": {
       "undefined": {
@@ -183599,10 +183599,29 @@
   "2527443": {
     "name": "Break the Bank",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1795998126,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 2418838,
+        "user_name": "Meeip",
+        "checkpoint_pass_rate": 74,
+        "position": "Thief",
+        "item_available": true
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1795912251,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2418838,
+        "user_name": "Meeip",
+        "checkpoint_pass_rate": 74,
+        "position": "Thief",
+        "item_available": true
+      }
+    ]
   },
   "2527445": {
     "name": "Ship Happens",
