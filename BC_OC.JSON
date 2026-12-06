@@ -184567,9 +184567,9 @@
   },
   "2548944": {
     "name": "Clinical Precision",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1796556852,
-    "executed_at": null,
+    "executed_at": 1796556911,
     "slots": {
       "undefined": {
         "user_id": 2679269,
@@ -185533,10 +185533,27 @@
   "2571032": {
     "name": "Clinical Precision",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1796643379,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 2754369,
+        "user_name": "Nate__",
+        "checkpoint_pass_rate": 66,
+        "position": "Cat Burglar"
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1796557249,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2754369,
+        "user_name": "Nate__",
+        "checkpoint_pass_rate": 66,
+        "position": "Cat Burglar"
+      }
+    ]
   },
   "2571033": {
     "name": "Sneaky Git Grab",
