@@ -185424,18 +185424,20 @@
     "status": "Recruiting",
     "ready_at": 1796646371,
     "executed_at": null,
-    "slots": {
-      "undefined": {
-        "user_id": 2085973,
-        "user_name": "Zefiris",
-        "checkpoint_pass_rate": 67,
-        "position": "Muscle"
-      }
-    },
+    "slots": {},
     "action_log": [
       {
         "timestamp": 1796560257,
         "action": "joined",
+        "slot": "undefined",
+        "user_id": 2085973,
+        "user_name": "Zefiris",
+        "checkpoint_pass_rate": 67,
+        "position": "Muscle"
+      },
+      {
+        "timestamp": 1796565045,
+        "action": "left",
         "slot": "undefined",
         "user_id": 2085973,
         "user_name": "Zefiris",
@@ -185534,10 +185536,29 @@
   "2564213": {
     "name": "Ship Happens",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1796651002,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 2085973,
+        "user_name": "Zefiris",
+        "checkpoint_pass_rate": 66,
+        "position": "Hustler",
+        "item_available": true
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1796565045,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2085973,
+        "user_name": "Zefiris",
+        "checkpoint_pass_rate": 66,
+        "position": "Hustler",
+        "item_available": true
+      }
+    ]
   },
   "2571031": {
     "name": "Dish It Out",
