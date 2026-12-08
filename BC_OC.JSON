@@ -185461,15 +185461,7 @@
     "status": "Recruiting",
     "ready_at": 1796856232,
     "executed_at": null,
-    "slots": {
-      "undefined": {
-        "user_id": 442690,
-        "user_name": "BeardedBenny",
-        "checkpoint_pass_rate": 64,
-        "position": "Hacker",
-        "item_available": false
-      }
-    },
+    "slots": {},
     "action_log": [
       {
         "timestamp": 1796560257,
@@ -185492,6 +185484,16 @@
       {
         "timestamp": 1796770250,
         "action": "joined",
+        "slot": "undefined",
+        "user_id": 442690,
+        "user_name": "BeardedBenny",
+        "checkpoint_pass_rate": 64,
+        "position": "Hacker",
+        "item_available": false
+      },
+      {
+        "timestamp": 1796773843,
+        "action": "left",
         "slot": "undefined",
         "user_id": 442690,
         "user_name": "BeardedBenny",
