@@ -184715,16 +184715,16 @@
   },
   "2552179": {
     "name": "Bidding War",
-    "status": "Planning",
+    "status": "Failure",
     "ready_at": 1796881610,
-    "executed_at": null,
+    "executed_at": 1796885945,
     "slots": {
       "undefined": {
         "user_id": 3139132,
         "user_name": "JuanPaulo",
         "checkpoint_pass_rate": 78,
         "position": "Bomber",
-        "item_available": false
+        "item_available": true
       }
     },
     "action_log": [
@@ -185747,9 +185747,9 @@
   },
   "2571033": {
     "name": "Sneaky Git Grab",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1796883900,
-    "executed_at": null,
+    "executed_at": 1796885827,
     "slots": {
       "undefined": {
         "user_id": 3805208,
@@ -185932,10 +185932,29 @@
   "2581342": {
     "name": "Honey Trap",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1796972352,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 3877112,
+        "user_name": "McJoey",
+        "checkpoint_pass_rate": 83,
+        "position": "Muscle",
+        "item_available": true
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1796886076,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3877112,
+        "user_name": "McJoey",
+        "checkpoint_pass_rate": 83,
+        "position": "Muscle",
+        "item_available": true
+      }
+    ]
   },
   "2581343": {
     "name": "Honey Trap",
