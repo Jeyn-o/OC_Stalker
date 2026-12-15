@@ -186730,9 +186730,9 @@
   },
   "2594090": {
     "name": "Clinical Precision",
-    "status": "Planning",
+    "status": "Failure",
     "ready_at": 1797315985,
-    "executed_at": null,
+    "executed_at": 1797316029,
     "slots": {
       "undefined": {
         "user_id": 3343429,
@@ -187199,8 +187199,8 @@
   },
   "2606551": {
     "name": "Cleared for Takeoff",
-    "status": "Recruiting",
-    "ready_at": 1797581178,
+    "status": "Planning",
+    "ready_at": 1797667578,
     "executed_at": null,
     "slots": {
       "undefined": {
@@ -187415,16 +187415,16 @@
   },
   "2610721": {
     "name": "Sneaky Git Grab",
-    "status": "Recruiting",
-    "ready_at": 1797476364,
+    "status": "Planning",
+    "ready_at": 1797562764,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 3805208,
-        "user_name": "AuntGoo",
-        "checkpoint_pass_rate": 77,
-        "position": "Hacker",
-        "item_available": false
+        "user_id": 3348136,
+        "user_name": "shrigma",
+        "checkpoint_pass_rate": 86,
+        "position": "Techie",
+        "item_available": true
       }
     },
     "action_log": [
@@ -187437,6 +187437,26 @@
         "checkpoint_pass_rate": 77,
         "position": "Hacker",
         "item_available": false
+      },
+      {
+        "timestamp": 1797316258,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 3805208,
+        "user_name": "AuntGoo",
+        "checkpoint_pass_rate": 77,
+        "position": "Hacker",
+        "item_available": false
+      },
+      {
+        "timestamp": 1797316258,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3348136,
+        "user_name": "shrigma",
+        "checkpoint_pass_rate": 86,
+        "position": "Techie",
+        "item_available": true
       }
     ]
   },
