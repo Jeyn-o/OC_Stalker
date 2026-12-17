@@ -187932,9 +187932,16 @@
   "2622940": {
     "name": "Ship Happens",
     "status": "Recruiting",
-    "ready_at": 1797547872,
+    "ready_at": 1797552590,
     "executed_at": null,
-    "slots": {},
+    "slots": {
+      "undefined": {
+        "user_id": 2671608,
+        "user_name": "AlfieG",
+        "checkpoint_pass_rate": 70,
+        "position": "Interrogator"
+      }
+    },
     "action_log": [
       {
         "timestamp": 1797462055,
@@ -187955,6 +187962,15 @@
         "checkpoint_pass_rate": 62,
         "position": "Hustler",
         "item_available": true
+      },
+      {
+        "timestamp": 1797466246,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2671608,
+        "user_name": "AlfieG",
+        "checkpoint_pass_rate": 70,
+        "position": "Interrogator"
       }
     ]
   },
