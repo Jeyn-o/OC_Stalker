@@ -186889,9 +186889,9 @@
   },
   "2599321": {
     "name": "Cleared for Takeoff",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1797530009,
-    "executed_at": null,
+    "executed_at": 1797530047,
     "slots": {
       "undefined": {
         "user_id": 2570952,
@@ -188048,14 +188048,15 @@
   "2624692": {
     "name": "Leave No Trace",
     "status": "Recruiting",
-    "ready_at": 1797605860,
+    "ready_at": 1797692260,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 3829359,
-        "user_name": "Manderigon",
-        "checkpoint_pass_rate": 69,
-        "position": "Techie"
+        "user_id": 2730718,
+        "user_name": "Haungpeary",
+        "checkpoint_pass_rate": 76,
+        "position": "Negotiator",
+        "item_available": true
       }
     },
     "action_log": [
@@ -188067,13 +188068,32 @@
         "user_name": "Manderigon",
         "checkpoint_pass_rate": 69,
         "position": "Techie"
+      },
+      {
+        "timestamp": 1797530457,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 3829359,
+        "user_name": "Manderigon",
+        "checkpoint_pass_rate": 69,
+        "position": "Techie"
+      },
+      {
+        "timestamp": 1797530457,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2730718,
+        "user_name": "Haungpeary",
+        "checkpoint_pass_rate": 76,
+        "position": "Negotiator",
+        "item_available": true
       }
     ]
   },
   "2627208": {
     "name": "Clinical Precision",
     "status": "Recruiting",
-    "ready_at": 1797598654,
+    "ready_at": 1797685054,
     "executed_at": null,
     "slots": {
       "undefined": {
