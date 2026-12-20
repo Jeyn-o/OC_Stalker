@@ -187631,9 +187631,9 @@
   },
   "2616905": {
     "name": "Window of Opportunity",
-    "status": "Planning",
+    "status": "Successful",
     "ready_at": 1797758839,
-    "executed_at": null,
+    "executed_at": 1797763512,
     "slots": {
       "undefined": {
         "user_id": 2677851,
@@ -188502,16 +188502,16 @@
   },
   "2634932": {
     "name": "Window of Opportunity",
-    "status": "Recruiting",
-    "ready_at": 1798029835,
+    "status": "Planning",
+    "ready_at": 1798116235,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 2163292,
-        "user_name": "Mihawk",
+        "user_id": 2677851,
+        "user_name": "Morot",
         "checkpoint_pass_rate": 74,
         "position": "Muscle",
-        "item_available": false
+        "item_available": true
       }
     },
     "action_log": [
@@ -188564,6 +188564,26 @@
         "checkpoint_pass_rate": 74,
         "position": "Muscle",
         "item_available": false
+      },
+      {
+        "timestamp": 1797763846,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 2163292,
+        "user_name": "Mihawk",
+        "checkpoint_pass_rate": 74,
+        "position": "Muscle",
+        "item_available": false
+      },
+      {
+        "timestamp": 1797763846,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2677851,
+        "user_name": "Morot",
+        "checkpoint_pass_rate": 74,
+        "position": "Muscle",
+        "item_available": true
       }
     ]
   },
