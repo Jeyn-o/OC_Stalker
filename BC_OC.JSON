@@ -188053,9 +188053,9 @@
   },
   "2624690": {
     "name": "No Reserve",
-    "status": "Planning",
+    "status": "Failure",
     "ready_at": 1797837645,
-    "executed_at": null,
+    "executed_at": 1797837669,
     "slots": {
       "undefined": {
         "user_id": 3949126,
@@ -188405,7 +188405,7 @@
         "user_name": "ARTHUR_CRICKET",
         "checkpoint_pass_rate": 78,
         "position": "Engineer",
-        "item_available": false
+        "item_available": true
       }
     },
     "action_log": [
@@ -188678,15 +188678,15 @@
   "2637107": {
     "name": "Bidding War",
     "status": "Recruiting",
-    "ready_at": 1798061960,
+    "ready_at": 1798148360,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 3442152,
-        "user_name": "Lockets",
-        "checkpoint_pass_rate": 77,
-        "position": "Robber",
-        "item_available": false
+        "user_id": 3949126,
+        "user_name": "Huntsmen",
+        "checkpoint_pass_rate": 70,
+        "position": "Bomber",
+        "item_available": true
       }
     },
     "action_log": [
@@ -188699,6 +188699,26 @@
         "checkpoint_pass_rate": 77,
         "position": "Robber",
         "item_available": false
+      },
+      {
+        "timestamp": 1797838256,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 3442152,
+        "user_name": "Lockets",
+        "checkpoint_pass_rate": 77,
+        "position": "Robber",
+        "item_available": false
+      },
+      {
+        "timestamp": 1797838256,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3949126,
+        "user_name": "Huntsmen",
+        "checkpoint_pass_rate": 70,
+        "position": "Bomber",
+        "item_available": true
       }
     ]
   },
