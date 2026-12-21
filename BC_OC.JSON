@@ -187746,9 +187746,17 @@
   "2616907": {
     "name": "Smoke and Wing Mirrors",
     "status": "Recruiting",
-    "ready_at": 1797862956,
+    "ready_at": 1797964367,
     "executed_at": null,
-    "slots": {},
+    "slots": {
+      "undefined": {
+        "user_id": 4248109,
+        "user_name": "Tovenaarke",
+        "checkpoint_pass_rate": 80,
+        "position": "Car Thief",
+        "item_available": true
+      }
+    },
     "action_log": [
       {
         "timestamp": 1797777049,
@@ -187769,6 +187777,16 @@
         "checkpoint_pass_rate": 85,
         "position": "Car Thief",
         "item_available": false
+      },
+      {
+        "timestamp": 1797878444,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 4248109,
+        "user_name": "Tovenaarke",
+        "checkpoint_pass_rate": 80,
+        "position": "Car Thief",
+        "item_available": true
       }
     ]
   },
@@ -189147,9 +189165,28 @@
   "2647370": {
     "name": "Break the Bank",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1797964424,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 2085973,
+        "user_name": "Zefiris",
+        "checkpoint_pass_rate": 65,
+        "position": "Thief",
+        "item_available": true
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1797878444,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2085973,
+        "user_name": "Zefiris",
+        "checkpoint_pass_rate": 65,
+        "position": "Thief",
+        "item_available": true
+      }
+    ]
   }
 }
