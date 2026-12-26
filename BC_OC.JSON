@@ -189388,15 +189388,7 @@
     "status": "Recruiting",
     "ready_at": 1798309985,
     "executed_at": null,
-    "slots": {
-      "undefined": {
-        "user_id": 2419133,
-        "user_name": "Jeyno",
-        "checkpoint_pass_rate": 76,
-        "position": "Interrogator",
-        "item_available": true
-      }
-    },
+    "slots": {},
     "action_log": [
       {
         "timestamp": 1797963063,
@@ -189461,6 +189453,16 @@
       {
         "timestamp": 1798269646,
         "action": "joined",
+        "slot": "undefined",
+        "user_id": 2419133,
+        "user_name": "Jeyno",
+        "checkpoint_pass_rate": 76,
+        "position": "Interrogator",
+        "item_available": true
+      },
+      {
+        "timestamp": 1798291246,
+        "action": "left",
         "slot": "undefined",
         "user_id": 2419133,
         "user_name": "Jeyno",
@@ -190097,7 +190099,7 @@
   "2668933": {
     "name": "Break the Bank",
     "status": "Recruiting",
-    "ready_at": 1798443434,
+    "ready_at": 1798529834,
     "executed_at": null,
     "slots": {
       "undefined": {
