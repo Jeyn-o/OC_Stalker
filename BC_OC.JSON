@@ -189388,15 +189388,7 @@
     "status": "Recruiting",
     "ready_at": 1798672234,
     "executed_at": null,
-    "slots": {
-      "undefined": {
-        "user_id": 1946159,
-        "user_name": "smyles",
-        "checkpoint_pass_rate": 67,
-        "position": "Cat Burglar",
-        "item_available": true
-      }
-    },
+    "slots": {},
     "action_log": [
       {
         "timestamp": 1797963063,
@@ -189521,6 +189513,16 @@
       {
         "timestamp": 1798413646,
         "action": "joined",
+        "slot": "undefined",
+        "user_id": 1946159,
+        "user_name": "smyles",
+        "checkpoint_pass_rate": 67,
+        "position": "Cat Burglar",
+        "item_available": true
+      },
+      {
+        "timestamp": 1798443655,
+        "action": "left",
         "slot": "undefined",
         "user_id": 1946159,
         "user_name": "smyles",
