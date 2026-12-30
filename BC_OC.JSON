@@ -190580,9 +190580,17 @@
   "2676604": {
     "name": "No Reserve",
     "status": "Recruiting",
-    "ready_at": 1798562525,
+    "ready_at": 1798744595,
     "executed_at": null,
-    "slots": {},
+    "slots": {
+      "undefined": {
+        "user_id": 3028402,
+        "user_name": "Benji_beanz",
+        "checkpoint_pass_rate": 81,
+        "position": "Techie",
+        "item_available": true
+      }
+    },
     "action_log": [
       {
         "timestamp": 1798476649,
@@ -190602,6 +190610,16 @@
         "user_name": "ShadowWolves",
         "checkpoint_pass_rate": 70,
         "position": "Engineer",
+        "item_available": true
+      },
+      {
+        "timestamp": 1798658451,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3028402,
+        "user_name": "Benji_beanz",
+        "checkpoint_pass_rate": 81,
+        "position": "Techie",
         "item_available": true
       }
     ]
