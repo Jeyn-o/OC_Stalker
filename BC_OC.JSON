@@ -190891,14 +190891,15 @@
   "2680116": {
     "name": "Clinical Precision",
     "status": "Recruiting",
-    "ready_at": 1798910575,
+    "ready_at": 1798996975,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 3449771,
-        "user_name": "Driccy",
-        "checkpoint_pass_rate": 68,
-        "position": "Cat Burglar"
+        "user_id": 2754369,
+        "user_name": "Nate__",
+        "checkpoint_pass_rate": 66,
+        "position": "Cleaner",
+        "item_available": false
       }
     },
     "action_log": [
@@ -190910,21 +190911,40 @@
         "user_name": "Driccy",
         "checkpoint_pass_rate": 68,
         "position": "Cat Burglar"
+      },
+      {
+        "timestamp": 1798825247,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 3449771,
+        "user_name": "Driccy",
+        "checkpoint_pass_rate": 68,
+        "position": "Cat Burglar"
+      },
+      {
+        "timestamp": 1798825247,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2754369,
+        "user_name": "Nate__",
+        "checkpoint_pass_rate": 66,
+        "position": "Cleaner",
+        "item_available": false
       }
     ]
   },
   "2680117": {
     "name": "Clinical Precision",
-    "status": "Planning",
+    "status": "Failure",
     "ready_at": 1798824016,
-    "executed_at": null,
+    "executed_at": 1798824727,
     "slots": {
       "undefined": {
         "user_id": 2754369,
         "user_name": "Nate__",
         "checkpoint_pass_rate": 66,
         "position": "Cleaner",
-        "item_available": false
+        "item_available": true
       }
     },
     "action_log": [
@@ -191006,10 +191026,29 @@
   "2680119": {
     "name": "Ship Happens",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1798911504,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 3193353,
+        "user_name": "xyicah",
+        "checkpoint_pass_rate": 70,
+        "position": "Hustler",
+        "item_available": false
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1798825247,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3193353,
+        "user_name": "xyicah",
+        "checkpoint_pass_rate": 70,
+        "position": "Hustler",
+        "item_available": false
+      }
+    ]
   },
   "2680120": {
     "name": "Break the Bank",
