@@ -190891,10 +190891,27 @@
   "2680116": {
     "name": "Clinical Precision",
     "status": "Recruiting",
-    "ready_at": null,
+    "ready_at": 1798910575,
     "executed_at": null,
-    "slots": {},
-    "action_log": []
+    "slots": {
+      "undefined": {
+        "user_id": 3449771,
+        "user_name": "Driccy",
+        "checkpoint_pass_rate": 68,
+        "position": "Cat Burglar"
+      }
+    },
+    "action_log": [
+      {
+        "timestamp": 1798824644,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 3449771,
+        "user_name": "Driccy",
+        "checkpoint_pass_rate": 68,
+        "position": "Cat Burglar"
+      }
+    ]
   },
   "2680117": {
     "name": "Clinical Precision",
@@ -191315,14 +191332,14 @@
   "2692785": {
     "name": "Bidding War",
     "status": "Recruiting",
-    "ready_at": 1799066286,
+    "ready_at": 1799152686,
     "executed_at": null,
     "slots": {
       "undefined": {
-        "user_id": 3977638,
-        "user_name": "Vasavi_shakti",
-        "checkpoint_pass_rate": 71,
-        "position": "Robber",
+        "user_id": 2671993,
+        "user_name": "DrBendova-PhD",
+        "checkpoint_pass_rate": 68,
+        "position": "Bomber",
         "item_available": true
       }
     },
@@ -191375,6 +191392,26 @@
         "user_name": "Vasavi_shakti",
         "checkpoint_pass_rate": 71,
         "position": "Robber",
+        "item_available": true
+      },
+      {
+        "timestamp": 1798824644,
+        "action": "left",
+        "slot": "undefined",
+        "user_id": 3977638,
+        "user_name": "Vasavi_shakti",
+        "checkpoint_pass_rate": 71,
+        "position": "Robber",
+        "item_available": true
+      },
+      {
+        "timestamp": 1798824644,
+        "action": "joined",
+        "slot": "undefined",
+        "user_id": 2671993,
+        "user_name": "DrBendova-PhD",
+        "checkpoint_pass_rate": 68,
+        "position": "Bomber",
         "item_available": true
       }
     ]
